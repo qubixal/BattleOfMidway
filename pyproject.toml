@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "battle-of-midway"
+version = "1.0.0"
+description = "A retro-style top-down aerial combat game inspired by the Battle of Midway"
+readme = "README.md"
+license = "GPL-3.0-only"
+requires-python = ">=3.8"
+authors = [
+    { name = "Qubixal Studios (QBS)" }
+]
+keywords = ["game", "pygame", "aerial combat", "retro", "battle of midway"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Games/Entertainment :: Arcade",
+]
+dependencies = [
+    "pygame>=2.6.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/ldpleo/BattleOfMidway"
+Repository = "https://github.com/ldpleo/BattleOfMidway"
+Issues = "https://github.com/ldpleo/BattleOfMidway/issues"
+
+[project.scripts]
+battle-of-midway = "MainController:main"
+
+[tool.setuptools]
+py-modules = ["MainController"]
+packages = ["GameFrame", "Rooms", "Objects"]
+
+[tool.setuptools.package-data]
+"*" = ["*.png", "*.mp3", "*.ttf"]
